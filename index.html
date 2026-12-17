@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucian</title>
+<meta name="description" content="Lucian 的个人站点">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Microsoft YaHei", sans-serif;
+    background: linear-gradient(160deg, #fdf6ec, #f3e8d8);
+    color: #3a2e22; padding: 24px;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: linear-gradient(160deg, #1d1712, #2a2018); color: #f0e4d3; }
+    .card { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12); }
+    .sub { color: #c9b8a3; }
+  }
+  .card {
+    max-width: 520px; width: 100%; text-align: center;
+    background: rgba(255,255,255,.65); border: 1px solid rgba(120,90,50,.18);
+    border-radius: 24px; padding: 48px 32px;
+    box-shadow: 0 12px 40px rgba(90,60,20,.12);
+  }
+  .bun { font-size: 56px; line-height: 1; }
+  h1 { margin: 16px 0 8px; font-size: 36px; letter-spacing: .02em; }
+  .sub { margin: 0; color: #7a6752; font-size: 16px; line-height: 1.7; }
+  .domain {
+    display: inline-block; margin-top: 24px; padding: 6px 14px;
+    border-radius: 999px; font-size: 13px; letter-spacing: .04em;
+    background: rgba(190,140,70,.15); color: inherit;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="bun" aria-hidden="true">🫘</div>
+    <h1>Lucian</h1>
+    <p class="sub">这里是我的个人站点，正在慢慢搭起来。<br>Something good is coming soon.</p>
+    <span class="domain">lucian.loc.cc</span>
+  </main>
+</body>
+</html>
